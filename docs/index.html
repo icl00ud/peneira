@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sem Spam de Resgate: tire o spam do PokeIdle do chat da Kick e da Twitch</title>
+<meta name="description" content="Extensão grátis que esconde do chat da Kick e da Twitch o spam de resgates de pontos, como &quot;resgatou Bônus +15% XP PokeIdle&quot;. Funciona no Chrome, Firefox, Brave, Edge e Opera.">
+<link rel="canonical" href="https://icl00ud.github.io/sem-spam-de-resgate/">
+<link rel="alternate" hreflang="pt-BR" href="https://icl00ud.github.io/sem-spam-de-resgate/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#0e0e10">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Sem Spam de Resgate">
+<meta property="og:title" content="Tire o spam de resgate do PokeIdle do chat da Kick e da Twitch">
+<meta property="og:description" content="Extensão grátis que esconde do chat os &quot;resgatou Bônus +15% XP PokeIdle&quot; e deixa só a conversa.">
+<meta property="og:url" content="https://icl00ud.github.io/sem-spam-de-resgate/">
+<meta property="og:image" content="https://icl00ud.github.io/sem-spam-de-resgate/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chat antes e depois: os resgates de PokeIdle somem e sobra só a conversa">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tire o spam de resgate do PokeIdle do chat da Kick e da Twitch">
+<meta name="twitter:description" content="Extensão grátis que esconde do chat os &quot;resgatou Bônus +15% XP PokeIdle&quot;.">
+<meta name="twitter:image" content="https://icl00ud.github.io/sem-spam-de-resgate/og.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Sem Spam de Resgate – Kick e Twitch",
+      "applicationCategory": "BrowserApplication",
+      "operatingSystem": "Chrome, Firefox, Brave, Edge, Opera",
+      "description": "Extensão de navegador que esconde do chat da Kick e da Twitch o spam de resgates de pontos do canal, como os bônus de XP do PokeIdle.",
+      "url": "https://icl00ud.github.io/sem-spam-de-resgate/",
+      "downloadUrl": "https://github.com/icl00ud/sem-spam-de-resgate/releases/latest",
+      "image": "https://icl00ud.github.io/sem-spam-de-resgate/og.jpg",
+      "softwareVersion": "1.0.0",
+      "inLanguage": "pt-BR",
+      "license": "https://opensource.org/licenses/MIT",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
+      "author": { "@type": "Person", "name": "icl00ud", "url": "https://github.com/icl00ud" }
+    },
+    {
+      "@type": "HowTo",
+      "name": "Como instalar a extensão Sem Spam de Resgate no Chrome",
+      "totalTime": "PT2M",
+      "step": [
+        { "@type": "HowToStep", "name": "Baixar", "text": "Baixe o arquivo zip na página de Releases do GitHub." },
+        { "@type": "HowToStep", "name": "Descompactar", "text": "Descompacte o zip numa pasta que você não vai apagar." },
+        { "@type": "HowToStep", "name": "Abrir extensões", "text": "Abra chrome://extensions e ligue o Modo do desenvolvedor." },
+        { "@type": "HowToStep", "name": "Carregar", "text": "Clique em Carregar sem compactação e escolha a pasta descompactada." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Como tirar os resgates do PokeIdle do chat da Kick?", "acceptedAnswer": { "@type": "Answer", "text": "Instale a extensão Sem Spam de Resgate. Ela esconde automaticamente as linhas \"resgatou Bônus +15% XP PokeIdle\" do chat da Kick, sem precisar configurar nada." } },
+        { "@type": "Question", "name": "Funciona no chat da Twitch?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Funciona no chat da Twitch e da Kick, inclusive no chat em janela separada (popout)." } },
+        { "@type": "Question", "name": "Vou deixar de ver todos os resgates?", "acceptedAnswer": { "@type": "Answer", "text": "Não. No modo padrão só o spam some: resgates de XP, bônus, boost e recompensas resgatadas em massa. Resgates normais, como pedir música, continuam aparecendo. Se quiser, dá para esconder todos." } },
+        { "@type": "Question", "name": "A extensão é grátis e segura?", "acceptedAnswer": { "@type": "Answer", "text": "É grátis e de código aberto. Ela não coleta nem envia nenhum dado: tudo roda no seu navegador e a única permissão usada é para salvar suas opções." } },
+        { "@type": "Question", "name": "Funciona no Brave, Edge e Opera?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Qualquer navegador baseado no Chromium instala a extensão pelo mesmo passo a passo do Chrome. No Firefox, instale pela loja da Mozilla." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+:root{--accent:#53fc18;--purple:#9147ff;--bg:#0e0e10;--card:#18181b;--line:#2f2f35;--fg:#efeff1;--muted:#adadb8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;gap:10px;padding:18px 0}
+header.top img{width:32px;height:32px}
+header.top strong{font-size:18px}
+header.top nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+header.top nav a{color:var(--muted);text-decoration:none}
+.hero{text-align:center;padding:48px 0 24px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.15;margin:0 0 16px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:clamp(17px,2.2vw,21px);color:var(--muted);max-width:720px;margin:0 auto 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.primary{background:var(--accent);color:#000}
+.btn.secondary{background:var(--card);color:var(--fg);border:1px solid var(--line)}
+.small{font-size:14px;color:var(--muted);margin-top:12px}
+figure{margin:40px 0 0}
+figure img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+figcaption{text-align:center;color:var(--muted);font-size:14px;margin-top:8px}
+section{padding:56px 0 8px}
+section h2{font-size:clamp(24px,3.2vw,34px);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 58px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:13px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#000;font-weight:800;display:grid;place-items:center;font-size:15px}
+code{background:#000;padding:2px 6px;border-radius:5px;font-size:15px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--muted);margin:10px 0 0}
+.quote{border-left:4px solid var(--purple);background:var(--card);padding:14px 18px;border-radius:8px;color:var(--muted);font-style:italic}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:28px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+@media(max-width:600px){header.top nav{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="icon.png" alt="" width="32" height="32">
+    <strong>Sem Spam de Resgate</strong>
+    <nav aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#instalar">Instalar</a>
+      <a href="#perguntas">Perguntas</a>
+      <a href="https://github.com/icl00ud/sem-spam-de-resgate">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Tire o spam de <em>resgate do PokeIdle</em> do chat da Kick e da Twitch</h1>
+      <p class="lead">Chega de rolar uma parede de "fulano resgatou Bônus +15% XP PokeIdle". Esta extensão grátis esconde o spam de resgates de pontos e deixa só a conversa do chat.</p>
+      <div class="cta">
+        <a class="btn primary" href="#instalar">Instalar no Chrome, Brave, Edge ou Opera</a>
+        <a class="btn secondary" href="https://addons.mozilla.org/pt-BR/firefox/addon/sem-spam-de-resgate/">Instalar no Firefox</a>
+      </div>
+      <p class="small">Grátis · Código aberto · Não coleta nenhum dado</p>
+      <figure>
+        <img src="antes-depois.webp" width="1280" height="800" alt="Comparação do chat: antes, vários 'resgatou Bônus +15% XP PokeIdle'; depois, só as mensagens das pessoas">
+        <figcaption>Antes e depois: o spam de resgate some, a conversa fica.</figcaption>
+      </figure>
+    </div>
+
+    <section id="problema">
+      <h2>O chat virou uma lista de resgates?</h2>
+      <p>Desde que o PokeIdle chegou às lives, muitos chats da Kick e da Twitch ficaram lotados de mensagens automáticas de resgate de pontos do canal. Elas empurram a conversa pra cima, escondem perguntas pro streamer e deixam o chat ilegível, principalmente com o <strong>modo lento</strong> ligado.</p>
+      <p class="quote">"Guys, sabem alguma extensão que tira esse monte de resgate do chat?" (pergunta real, no meio do spam)</p>
+      <p>Agora tem.</p>
+    </section>
+
+    <section id="como-funciona">
+      <h2>Como funciona</h2>
+      <div class="grid">
+        <div class="card"><h3>Esconde XP, bônus e boost</h3><p>Resgates como "Bônus +15% XP PokeIdle", "Capture Boost" e outros de jogos idle somem na hora.</p></div>
+        <div class="card"><h3>Aprende sozinha</h3><p>Se uma recompensa nova começa a ser resgatada em massa, ela é marcada como spam e passa a ser escondida.</p></div>
+        <div class="card"><h3>Não esconde o que importa</h3><p>Resgates normais, como pedir música ou mandar recado na tela, continuam aparecendo.</p></div>
+        <div class="card"><h3>Você escolhe</h3><p>Três modos: só o spam (padrão), todos os resgates ou nada. Dá pra adicionar palavras extras.</p></div>
+      </div>
+    </section>
+
+    <section id="instalar">
+      <h2>Como instalar no Chrome, Brave, Edge e Opera</h2>
+      <ol class="steps">
+        <li>Baixe o arquivo <code>.zip</code> mais recente: <a href="https://github.com/icl00ud/sem-spam-de-resgate/releases/latest">página de downloads no GitHub</a>.</li>
+        <li>Descompacte o zip numa pasta que você não vai apagar (ex.: <code>Documentos/sem-spam-de-resgate</code>).</li>
+        <li>Abra <code>chrome://extensions</code> (no Brave: <code>brave://extensions</code>, no Edge: <code>edge://extensions</code>, no Opera: <code>opera://extensions</code>).</li>
+        <li>Ligue o <strong>Modo do desenvolvedor</strong>.</li>
+        <li>Clique em <strong>Carregar sem compactação</strong> e escolha a pasta que você descompactou. Pronto!</li>
+      </ol>
+      <p class="small">No <strong>Firefox</strong> é só um clique: <a href="https://addons.mozilla.org/pt-BR/firefox/addon/sem-spam-de-resgate/">instale pela loja da Mozilla</a>.</p>
+    </section>
+
+    <section id="perguntas">
+      <h2>Perguntas frequentes</h2>
+      <details open><summary>Como tirar os resgates do PokeIdle do chat da Kick?</summary><p>Instale a extensão. Ela esconde automaticamente as linhas "resgatou Bônus +15% XP PokeIdle" do chat da Kick, sem precisar configurar nada.</p></details>
+      <details><summary>Funciona no chat da Twitch?</summary><p>Sim. Funciona no chat da Twitch e da Kick, inclusive no chat em janela separada (popout).</p></details>
+      <details><summary>Vou deixar de ver todos os resgates?</summary><p>Não. No modo padrão só o spam some: resgates de XP, bônus, boost e recompensas resgatadas em massa. Resgates normais continuam aparecendo. Se quiser, dá pra esconder todos.</p></details>
+      <details><summary>A extensão é grátis e segura?</summary><p>É grátis e de código aberto. Ela não coleta nem envia nenhum dado: tudo roda no seu navegador e a única permissão usada é pra salvar suas opções. O código está no <a href="https://github.com/icl00ud/sem-spam-de-resgate">GitHub</a>.</p></details>
+      <details><summary>Funciona no Brave, Edge e Opera?</summary><p>Sim. Qualquer navegador baseado no Chromium instala pelo mesmo passo a passo do Chrome.</p></details>
+      <details><summary>Por que não está na Chrome Web Store?</summary><p>Por enquanto a instalação no Chrome é manual, direto do GitHub, e leva uns 2 minutos. No Firefox ela está na loja oficial.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    Sem Spam de Resgate é um projeto independente e de código aberto (licença MIT), sem relação com a Kick, a Twitch ou o PokeIdle.<br>
+    <a href="https://github.com/icl00ud/sem-spam-de-resgate">Código no GitHub</a> · <a href="https://github.com/icl00ud/sem-spam-de-resgate/blob/main/PRIVACY.md">Privacidade</a> · <a href="https://github.com/icl00ud/sem-spam-de-resgate/issues">Reportar problema</a>
+  </footer>
+</div>
+</body>
+</html>

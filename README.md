@@ -6,6 +6,8 @@ Extensão para Firefox, Chrome, Edge, Brave e Opera que esconde do chat da **Kic
 fulano resgatou Bônus +15% XP PokeIdle
 ```
 
+Site: **https://icl00ud.github.io/sem-spam-de-resgate/**
+
 ## Como instalar
 
 ### Firefox
