@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon32.png" alt="" width="24" height="24">
+    <h1>Sem Spam de Resgate</h1>
+  </header>
+
+  <p id="stats" class="stats">Abra um chat da Kick ou da Twitch.</p>
+
+  <fieldset>
+    <legend>O que esconder</legend>
+    <label><input type="radio" name="mode" value="spam"> <span><b>Só o spam de resgate</b><small>XP, bônus, boost e resgates repetidos em massa</small></span></label>
+    <label><input type="radio" name="mode" value="every"> <span><b>Todos os resgates</b><small>Nenhum resgate de pontos aparece</small></span></label>
+    <label><input type="radio" name="mode" value="all"> <span><b>Nada (mostrar tudo)</b><small>Desliga o filtro</small></span></label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Palavras extras</legend>
+    <small>Resgates com estas palavras também somem. Uma por linha.</small>
+    <textarea id="keywords" rows="3" placeholder="ex.: pokébola"></textarea>
+    <button id="save">Salvar palavras</button>
+    <span id="saved" class="saved" hidden>Salvo!</span>
+  </fieldset>
+
+  <script src="popup.js"></script>
+</body>
+</html>

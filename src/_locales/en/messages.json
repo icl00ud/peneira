@@ -1,0 +1,4 @@
+{
+  "extName": { "message": "No Redeem Spam – Kick & Twitch" },
+  "extDescription": { "message": "Hides channel-point redeem spam (like \"redeemed +15% XP Bonus\") from Kick and Twitch chat." }
+}
