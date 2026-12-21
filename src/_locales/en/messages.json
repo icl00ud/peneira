@@ -1,4 +1,4 @@
 {
-  "extName": { "message": "ChatZen: no redeem spam in chat" },
+  "extName": { "message": "Peneira: no redeem spam in chat" },
   "extDescription": { "message": "Hides channel-point redeem spam (like \"redeemed +15% XP Bonus\") from Kick and Twitch chat." }
 }

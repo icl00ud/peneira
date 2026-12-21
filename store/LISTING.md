@@ -1,6 +1,6 @@
 # Textos para as lojas
 
-**Nome:** ChatZen: chat sem spam de resgate
+**Nome:** Peneira: chat sem spam de resgate
 **Categoria:** Social e comunicação (Chrome/Edge) · Social e comunicação (Firefox)
 **Idioma principal:** Português (Brasil)
 

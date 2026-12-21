@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://icl00ud.github.io/chatzen/sitemap.xml
+Sitemap: https://icl00ud.github.io/peneira/sitemap.xml
