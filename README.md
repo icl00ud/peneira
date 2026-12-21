@@ -1,4 +1,4 @@
-# Sem Spam de Resgate (Kick e Twitch)
+# ChatZen (Kick e Twitch)
 
 Extensão para Firefox, Chrome, Edge, Brave e Opera que esconde do chat da **Kick** e da **Twitch** o spam de resgates de pontos do canal, como:
 
@@ -6,17 +6,17 @@ Extensão para Firefox, Chrome, Edge, Brave e Opera que esconde do chat da **Kic
 fulano resgatou Bônus +15% XP PokeIdle
 ```
 
-Site: **https://icl00ud.github.io/sem-spam-de-resgate/**
+Site: **https://icl00ud.github.io/chatzen/**
 
 ## Como instalar
 
 ### Firefox
-Instale pela loja oficial da Mozilla: [addons.mozilla.org/firefox/addon/sem-spam-de-resgate](https://addons.mozilla.org/pt-BR/firefox/addon/sem-spam-de-resgate/) (a página fica no ar assim que a revisão da Mozilla terminar).
+Instale pela loja oficial da Mozilla: [addons.mozilla.org/firefox/addon/chatzen](https://addons.mozilla.org/pt-BR/firefox/addon/chatzen/) (a página fica no ar assim que a revisão da Mozilla terminar).
 
 ### Chrome, Brave, Edge, Opera e outros navegadores Chromium (instalação manual, grátis)
 
-1. Vá em **[Releases](../../releases/latest)** e baixe o arquivo `sem-spam-de-resgate-<versão>.zip`.
-2. Descompacte o zip numa pasta que você **não vai apagar** (por exemplo, `Documentos/sem-spam-de-resgate`). O navegador carrega a extensão direto dessa pasta.
+1. Vá em **[Releases](../../releases/latest)** e baixe o arquivo `chatzen-<versão>.zip`.
+2. Descompacte o zip numa pasta que você **não vai apagar** (por exemplo, `Documentos/chatzen`). O navegador carrega a extensão direto dessa pasta.
 3. Abra a página de extensões:
    - Chrome: `chrome://extensions`
    - Brave: `brave://extensions`
@@ -51,7 +51,7 @@ A extensão não coleta, envia nem guarda dados de ninguém. Tudo roda localment
 
 ```
 npm test        # testes da regra de spam
-npm run build   # gera dist/sem-spam-de-resgate-<versão>.zip
+npm run build   # gera dist/chatzen-<versão>.zip
 ```
 
 Para testar localmente no Chrome: `chrome://extensions` → ativar *Modo do desenvolvedor* → *Carregar sem compactação* → escolher a pasta `src/`.

@@ -1,8 +1,8 @@
-# Política de privacidade – Sem Spam de Resgate
+# Política de privacidade – ChatZen
 
 Última atualização: 21 de dezembro de 2026.
 
-A extensão **Sem Spam de Resgate** não coleta, armazena, vende nem compartilha nenhum dado pessoal ou de navegação.
+A extensão **ChatZen** não coleta, armazena, vende nem compartilha nenhum dado pessoal ou de navegação.
 
 - Ela lê o chat da Kick e da Twitch **apenas dentro do seu navegador**, para decidir quais mensagens de resgate esconder.
 - Nenhuma informação sai do seu computador. A extensão não faz requisições de rede.

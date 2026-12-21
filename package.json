@@ -1,6 +1,6 @@
 {
-  "name": "chat-sem-spam-de-resgate",
-  "version": "1.0.0",
+  "name": "chatzen",
+  "version": "1.0.1",
   "private": true,
   "description": "Extensão que esconde spam de resgates de pontos no chat da Kick e da Twitch",
   "scripts": {
